@@ -1,12 +1,14 @@
 {
   "name": "AVANTA · AUTOPILOT",
   "short_name": "AVANTA",
+  "description": "AVANTA Autopilot System — Code Runner & AI Interface",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#000508",
+  "background_color": "#000000",
   "theme_color": "#000508",
   "orientation": "portrait",
+  "lang": "bn",
   "icons": [
     {
       "src": "icon-192.png",
